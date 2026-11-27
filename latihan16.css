@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.jumbotron {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+nav {
+    background-color: #34495e;
+    padding: 12px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #f39c12;
+}
+
+.konten {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.konten h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.gambar-motor {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+}
+
+.konten h3 {
+    color: #e74c3c;
+    margin: 20px 0 10px;
+}
+
+.konten ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.konten ul li {
+    margin: 8px 0;
+}
